@@ -1,0 +1,108 @@
+{
+  "rows": [
+    {
+      "id": "receipt1-clear",
+      "kind": "clear",
+      "verdict": "EXACT",
+      "total_expected": 133000,
+      "total_got": 133000,
+      "items_expected": 4,
+      "items_got": 4,
+      "items_sum": 133000,
+      "store_got": null,
+      "date_got": "29-12-2026",
+      "seconds": null
+    },
+    {
+      "id": "receipt2-blurry",
+      "kind": "tricky: gaussian blur + 3deg rotation",
+      "verdict": "FLAGGED",
+      "total_expected": 49000,
+      "total_got": 49000,
+      "items_expected": 3,
+      "items_got": 2,
+      "items_sum": 44000,
+      "store_got": null,
+      "date_got": "28-12-2026",
+      "seconds": null
+    },
+    {
+      "id": "receipt3-tricky",
+      "kind": "discount line (negative)",
+      "verdict": "EXACT",
+      "total_expected": 63000,
+      "total_got": 63000,
+      "items_expected": 3,
+      "items_got": 3,
+      "items_sum": 63000,
+      "store_got": "APOTEK SEHAT",
+      "date_got": "29-12-2026",
+      "seconds": null
+    },
+    {
+      "id": "receipt4-qty",
+      "kind": "qty x unit price (line total expected)",
+      "verdict": "EXACT",
+      "total_expected": 61000,
+      "total_got": 61000,
+      "items_expected": 3,
+      "items_got": 3,
+      "items_sum": 61000,
+      "store_got": null,
+      "date_got": "29-12-2026",
+      "seconds": 103.4
+    },
+    {
+      "id": "receipt5-ppn",
+      "kind": "PPN 11% tax line + subtotal trap",
+      "verdict": "FLAGGED",
+      "total_expected": 66600,
+      "total_got": 66600,
+      "items_expected": 4,
+      "items_got": 3,
+      "items_sum": 60000,
+      "store_got": null,
+      "date_got": "29-12-2026",
+      "seconds": 93.4
+    },
+    {
+      "id": "receipt6-cash",
+      "kind": "cash/change + transaction-number traps",
+      "verdict": "EXACT",
+      "total_expected": 45000,
+      "total_got": 45000,
+      "items_expected": 3,
+      "items_got": 3,
+      "items_sum": 45000,
+      "store_got": null,
+      "date_got": "29-12-2026",
+      "seconds": 55.4
+    },
+    {
+      "id": "receipt7-long",
+      "kind": "long list, 8 items, smaller print",
+      "verdict": "EXACT",
+      "total_expected": 147500,
+      "total_got": 147500,
+      "items_expected": 8,
+      "items_got": 8,
+      "items_sum": 147500,
+      "store_got": null,
+      "date_got": "29-12-2026",
+      "seconds": 76.3
+    },
+    {
+      "id": "receipt8-faded",
+      "kind": "tricky: faded thermal print + rotation",
+      "verdict": "EXACT",
+      "total_expected": 29000,
+      "total_got": 29000,
+      "items_expected": 3,
+      "items_got": 3,
+      "items_sum": 29000,
+      "store_got": null,
+      "date_got": "28-12-2026",
+      "seconds": 57.5
+    }
+  ]
+}

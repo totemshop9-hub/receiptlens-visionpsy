@@ -1,0 +1,20 @@
+{
+  "date": "28-12-2026",
+  "items": [
+    {
+      "name": "Bubur ayam",
+      "price_idr": 15000
+    },
+    {
+      "name": "Sate usus",
+      "price_idr": 10000
+    },
+    {
+      "name": "Teh hangat",
+      "price_idr": 4000
+    }
+  ],
+  "total_idr": 29000,
+  "items_sum_idr": 29000,
+  "total_matches": true
+}

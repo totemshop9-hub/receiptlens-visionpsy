@@ -1,0 +1,21 @@
+{
+  "date": "29-12-2026",
+  "items": [
+    {
+      "name": "Nasi rendang",
+      "price_idr": 40000
+    },
+    {
+      "name": "Es jeruk",
+      "price_idr": 10000
+    },
+    {
+      "name": "Kerupuk kulit",
+      "price_idr": 10000
+    }
+  ],
+  "total_idr": 66600,
+  "items_sum_idr": 60000,
+  "total_matches": false,
+  "warning": "items sum 60000 != printed total 66600 (diff 6600); a line was probably missed or misread - check the photo before booking"
+}

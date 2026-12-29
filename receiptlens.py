@@ -15,15 +15,20 @@ PROMPT = ("Read this Indonesian receipt. Return ONLY JSON with keys store, date,
           "items (array of name and price_idr as integer; use negative price_idr "
           "for discount lines), total_idr. Prices like 68.000 mean 68000.")
 
-def run_model(image, llama_cli, model, mmproj, threads=4):
+def extract_json(text):
+    m = re.search(r"\{.*\}", text, re.S)
+    if not m:
+        raise RuntimeError("model returned no JSON:\n" + text[-500:])
+    return json.loads(m.group(0))
+
+def run_model_raw(image, llama_cli, model, mmproj, threads=4):
     cmd = [llama_cli, "-m", model, "--mmproj", mmproj, "--image", image,
            "-rea", "off", "-p", PROMPT, "-n", "256", "--temp", "0",
            "-t", str(threads), "--single-turn"]
-    out = subprocess.run(cmd, capture_output=True, text=True, timeout=600).stdout
-    m = re.search(r"\{.*\}", out, re.S)
-    if not m:
-        raise RuntimeError("model returned no JSON:\n" + out[-500:])
-    return json.loads(m.group(0))
+    return subprocess.run(cmd, capture_output=True, text=True, timeout=600).stdout
+
+def run_model(image, llama_cli, model, mmproj, threads=4):
+    return extract_json(run_model_raw(image, llama_cli, model, mmproj, threads))
 
 def validate(data):
     items_sum = sum(int(i["price_idr"]) for i in data.get("items", []))

@@ -1,0 +1,17 @@
+{
+  "date": "28-12-2026",
+  "items": [
+    {
+      "name": "Nasi ayam",
+      "price_idr": 36000
+    },
+    {
+      "name": "Es teh",
+      "price_idr": 8000
+    }
+  ],
+  "total_idr": 49000,
+  "items_sum_idr": 44000,
+  "total_matches": false,
+  "warning": "items sum 44000 != printed total 49000 (diff 5000); a line was probably missed or misread - check the photo before booking"
+}

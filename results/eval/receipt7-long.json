@@ -1,0 +1,40 @@
+{
+  "date": "29-12-2026",
+  "items": [
+    {
+      "name": "Beras 2kg",
+      "price_idr": 27000
+    },
+    {
+      "name": "Ayam potong 1kg",
+      "price_idr": 38500
+    },
+    {
+      "name": "Bawang merah",
+      "price_idr": 14000
+    },
+    {
+      "name": "Cabai rawit",
+      "price_idr": 9000
+    },
+    {
+      "name": "Tomat 500g",
+      "price_idr": 8500
+    },
+    {
+      "name": "Kecap manis",
+      "price_idr": 11000
+    },
+    {
+      "name": "Teh celup isi 25",
+      "price_idr": 7500
+    },
+    {
+      "name": "Biskuit kaleng",
+      "price_idr": 32000
+    }
+  ],
+  "total_idr": 147500,
+  "items_sum_idr": 147500,
+  "total_matches": true
+}

@@ -1,0 +1,24 @@
+{
+  "date": "29-12-2026",
+  "items": [
+    {
+      "name": "Beras 5kg",
+      "price_idr": 68000
+    },
+    {
+      "name": "Telur 1kg",
+      "price_idr": 28500
+    },
+    {
+      "name": "Minyak goreng",
+      "price_idr": 19000
+    },
+    {
+      "name": "Gula 1kg",
+      "price_idr": 17500
+    }
+  ],
+  "total_idr": 133000,
+  "items_sum_idr": 133000,
+  "total_matches": true
+}

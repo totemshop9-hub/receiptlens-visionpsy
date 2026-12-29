@@ -1,0 +1,20 @@
+{
+  "date": "29-12-2026",
+  "items": [
+    {
+      "name": "Es kopi susu",
+      "price_idr": 36000
+    },
+    {
+      "name": "Roti bakar coklat",
+      "price_idr": 15000
+    },
+    {
+      "name": "Air mineral",
+      "price_idr": 10000
+    }
+  ],
+  "total_idr": 61000,
+  "items_sum_idr": 61000,
+  "total_matches": true
+}

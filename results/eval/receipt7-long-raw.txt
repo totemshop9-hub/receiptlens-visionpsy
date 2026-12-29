@@ -1,0 +1,49 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b13800-3234c400b
+model      : ../models/VisionPsy2-850M-q4_0.gguf
+ftype      : Q4_0
+modalities : text, vision, video
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+  /image <file>       add an image file
+  /video <file>       add a video file
+
+
+Loaded media from '/home/hatch/workspace/run/visionpsy/receiptlens/examples/receipt7-long.png'
+
+> Read this Indonesian receipt. Return ONLY JSON with keys store, date, items (array of name and price_idr as integer; use negative price_idr for discount lines), total_idr. Prices like 68.000 mean 68000.
+{
+    "date": "29-12-2026",
+    "items": [
+        {"name": "Beras 2kg", "price_idr": 27000},
+        {"name": "Ayam potong 1kg", "price_idr": 38500},
+        {"name": "Bawang merah", "price_idr": 14000},
+        {"name": "Cabai rawit", "price_idr": 9000},
+        {"name": "Tomat 500g", "price_idr": 8500},
+        {"name": "Kecap manis", "price_idr": 11000},
+        {"name": "Teh celup isi 25", "price_idr": 7500},
+        {"name": "Biskuit kaleng", "price_idr": 32000}
+    ],
+    "total_idr": 147500
+}
+
+[ Prompt: 22.7 t/s | Generation: 5.5 t/s ]
+
+
+Exiting...

@@ -1,0 +1,53 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\| 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b13800-3234c400b
+model      : ../models/VisionPsy2-850M-q4_0.gguf
+ftype      : Q4_0
+modalities : text, vision, video
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+  /image <file>       add an image file
+  /video <file>       add a video file
+
+
+Loaded media from '/home/hatch/workspace/run/visionpsy/receiptlens/examples/receipt4-qty.png'
+
+> Read this Indonesian receipt. Return ONLY JSON with keys store, date, items (array of name and price_idr as integer; use negative price_idr for discount lines), total_idr. Prices like 68.000 mean 68000.
+{
+    "date": "29-12-2026",
+    "items": [
+        {
+            "name": "Es kopi susu",
+            "price_idr": 36000
+        },
+        {
+            "name": "Roti bakar coklat",
+            "price_idr": 15000
+        },
+        {
+            "name": "Air mineral",
+            "price_idr": 10000
+        }
+    ],
+    "total_idr": 61000
+}
+
+[ Prompt: 20.6 t/s | Generation: 5.0 t/s ]
+
+
+Exiting...
