@@ -1,0 +1,35 @@
+
+<think>
+
+I'm reading the receipt image and extracting the relevant information:
+
+- Date: 29-12-2026 10:15
+- Total: 133,000 (in IDR)
+- Items listed:
+  - Beras 5kg: 68,000
+  - Telur 1kg: 28,500
+  - Minyak goreng: 19,000
+  - Gula 1kg: 17,500
+
+The receipt lists prices in Indonesian currency, with "68.000" meaning 68,000 IDR.
+
+We need to:
+- store: date
+- items: array of name and price_idr as integer
+- total_idr
+
+From the table:
+- Beras 5kg → price_idr = 68000
+- Telur 1kg → price_idr = 28500
+- Minyak goreng → price_idr = 19000
+- Gula 1kg → price_idr = 17500
+
+The "items" array should be in name and price_idr format.
+
+Total IDR is given as 133,000.
+
+Let's construct the JSON:
+
+{
+  "date": "29-1
+

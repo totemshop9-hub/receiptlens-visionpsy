@@ -1,0 +1,19 @@
+{
+    "date": "28-12-2026",
+    "items": [
+        {
+            "name": "Nasi ayam",
+            "price_idr": 36000
+        },
+        {
+            "name": "Es teh",
+            "price_idr": 8000
+        }
+    ],
+    "total_idr": 49000
+}
+
+[ Prompt: 21.6 t/s | Generation: 6.7 t/s ]
+
+
+Exiting...

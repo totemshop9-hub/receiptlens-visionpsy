@@ -1,0 +1,45 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b13800-3234c400b
+model      : models/VisionPsy2-850M-q4_0.gguf
+ftype      : Q4_0
+modalities : text, vision, video
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+  /image <file>       add an image file
+  /video <file>       add a video file
+
+
+Loaded media from 'receiptlens/examples/receipt1-clear.png'
+
+> Read this Indonesian receipt. Return ONLY JSON with keys store, date, items (array of name and price_idr as integer), total_idr. Prices like 68.000 mean 68000.
+{
+  "date": "29-12-2026",
+  "items": [
+    {"name": "Beras 5kg", "price_idr": 68000},
+    {"name": "Telur 1kg", "price_idr": 28500},
+    {"name": "Minyak goreng", "price_idr": 19000},
+    {"name": "Gula 1kg", "price_idr": 17500}
+  ],
+  "total_idr": 133000
+}
+
+[ Prompt: 24.4 t/s | Generation: 6.3 t/s ]
+
+
+Exiting...

@@ -1,0 +1,15 @@
+{
+    "store": "APOTEK SEHAT",
+    "date": "29-12-2026",
+    "items": [
+        {"name": "Vitamin C", "price_idr": 45000},
+        {"name": "Masker isi 10", "price_idr": 25000},
+        {"name": "Diskon member", "price_idr": -7000}
+    ],
+    "total_idr": 63000
+}
+
+[ Prompt: 22.9 t/s | Generation: 10.8 t/s ]
+
+
+Exiting...
